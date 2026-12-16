@@ -1,0 +1,148 @@
+{
+ "metersPerPoint": 0.017638888888888888,
+ "rooms": [
+  {
+   "id": 1,
+   "centerline": [
+    {
+     "x": 120,
+     "y": 120
+    },
+    {
+     "x": 460.16,
+     "y": 120
+    },
+    {
+     "x": 460.16,
+     "y": 573.54
+    },
+    {
+     "x": 120,
+     "y": 573.54
+    }
+   ],
+   "floor": [
+    {
+     "x": 128.5,
+     "y": 128.5
+    },
+    {
+     "x": 455.91,
+     "y": 128.5
+    },
+    {
+     "x": 455.91,
+     "y": 565.04
+    },
+    {
+     "x": 128.5,
+     "y": 565.04
+    }
+   ],
+   "centerlineAreaSquareMeters": 48,
+   "floorAreaSquareMeters": 44.469,
+   "floorPerimeterMeters": 26.95,
+   "wallIds": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "gaps": [
+    {
+     "wallId": 5,
+     "gapId": 1,
+     "openingId": 1,
+     "kind": "passage"
+    },
+    {
+     "wallId": 5,
+     "gapId": 2,
+     "openingId": 2,
+     "kind": "passage"
+    },
+    {
+     "wallId": 6,
+     "gapId": 3,
+     "openingId": 3,
+     "kind": "passage"
+    }
+   ],
+   "labels": [
+    "Ndenja"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  },
+  {
+   "id": 2,
+   "centerline": [
+    {
+     "x": 460.16,
+     "y": 120
+    },
+    {
+     "x": 800.32,
+     "y": 120
+    },
+    {
+     "x": 800.32,
+     "y": 573.54
+    },
+    {
+     "x": 460.16,
+     "y": 573.54
+    }
+   ],
+   "floor": [
+    {
+     "x": 464.41,
+     "y": 128.5
+    },
+    {
+     "x": 791.82,
+     "y": 128.5
+    },
+    {
+     "x": 791.82,
+     "y": 565.04
+    },
+    {
+     "x": 464.41,
+     "y": 565.04
+    }
+   ],
+   "centerlineAreaSquareMeters": 48,
+   "floorAreaSquareMeters": 44.468,
+   "floorPerimeterMeters": 26.95,
+   "wallIds": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "gaps": [
+    {
+     "wallId": 5,
+     "gapId": 1,
+     "openingId": 1,
+     "kind": "passage"
+    },
+    {
+     "wallId": 5,
+     "gapId": 2,
+     "openingId": 2,
+     "kind": "passage"
+    }
+   ],
+   "labels": [
+    "Dhoma gjumi"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  }
+ ],
+ "notes": []
+}

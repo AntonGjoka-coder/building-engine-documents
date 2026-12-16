@@ -1,0 +1,178 @@
+{
+  "source": "BluepriceAPI main 68e9b8c: PdfPigVectorExtractor \u002B VectorPageSerializer \u002B PlanGeometryAnalyzer",
+  "plan": "flat-1-100.pdf",
+  "page": 1,
+  "metersPerPoint": 0.035277777777777776,
+  "walls": [
+    {
+      "start": {
+        "x": 127.09,
+        "y": 123.54
+      },
+      "end": {
+        "x": 176.69,
+        "y": 123.54
+      },
+      "thickness": 7.09
+    },
+    {
+      "start": {
+        "x": 210.71,
+        "y": 123.54
+      },
+      "end": {
+        "x": 396.38,
+        "y": 123.54
+      },
+      "thickness": 7.09
+    },
+    {
+      "start": {
+        "x": 127.09,
+        "y": 286.53
+      },
+      "end": {
+        "x": 396.38,
+        "y": 286.53
+      },
+      "thickness": 7.09
+    },
+    {
+      "start": {
+        "x": 399.92,
+        "y": 127.09
+      },
+      "end": {
+        "x": 399.92,
+        "y": 282.99
+      },
+      "thickness": 7.08
+    },
+    {
+      "start": {
+        "x": 261.73,
+        "y": 127.09
+      },
+      "end": {
+        "x": 261.73,
+        "y": 176.69
+      },
+      "thickness": 3.4
+    },
+    {
+      "start": {
+        "x": 261.73,
+        "y": 202.21
+      },
+      "end": {
+        "x": 261.73,
+        "y": 282.99
+      },
+      "thickness": 3.4
+    },
+    {
+      "start": {
+        "x": 123.55,
+        "y": 127.09
+      },
+      "end": {
+        "x": 123.54,
+        "y": 282.99
+      },
+      "thickness": 7.09
+    }
+  ],
+  "openings": [
+    {
+      "kind": "Window",
+      "start": {
+        "x": 176.69,
+        "y": 123.54
+      },
+      "end": {
+        "x": 210.71,
+        "y": 123.54
+      }
+    },
+    {
+      "kind": "Door",
+      "start": {
+        "x": 261.73,
+        "y": 176.69
+      },
+      "end": {
+        "x": 261.73,
+        "y": 202.21
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "labels": [
+        "Dhoma"
+      ],
+      "labelledAreaSquareMeters": 25.80,
+      "centerlineAreaSquareMeters": 28.03,
+      "innerAreaSquareMeters": 25.793,
+      "innerPerimeterMeters": 20.379,
+      "centerline": [
+        {
+          "x": 123.55,
+          "y": 123.54
+        },
+        {
+          "x": 261.73,
+          "y": 123.54
+        },
+        {
+          "x": 261.73,
+          "y": 286.53
+        },
+        {
+          "x": 123.54,
+          "y": 286.53
+        }
+      ]
+    },
+    {
+      "labels": [
+        "Kuzhina"
+      ],
+      "labelledAreaSquareMeters": null,
+      "centerlineAreaSquareMeters": 28.031,
+      "innerAreaSquareMeters": 25.795,
+      "innerPerimeterMeters": 20.38,
+      "centerline": [
+        {
+          "x": 261.73,
+          "y": 123.54
+        },
+        {
+          "x": 399.92,
+          "y": 123.54
+        },
+        {
+          "x": 399.92,
+          "y": 286.53
+        },
+        {
+          "x": 261.73,
+          "y": 286.53
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "1 group(s) of closely spaced parallel lines were not read as walls (hatching or layered walls); check them on the plan."
+  ],
+  "scale": {
+    "outcome": "Unresolved",
+    "ratio": null,
+    "noteRatios": [
+      100
+    ],
+    "suggestedRatio": null,
+    "issue": "The scale note 1:100 could not be checked: no written dimension was found next to a drawn line.",
+    "dimensions": []
+  }
+}

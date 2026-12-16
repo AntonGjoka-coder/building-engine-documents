@@ -1,0 +1,286 @@
+{
+  "source": "BluepriceAPI main 68e9b8c: PdfPigVectorExtractor \u002B VectorPageSerializer \u002B PlanGeometryAnalyzer",
+  "plan": "openings-1-50.pdf",
+  "page": 1,
+  "metersPerPoint": 0.017638888888888888,
+  "walls": [
+    {
+      "start": {
+        "x": 120,
+        "y": 120
+      },
+      "end": {
+        "x": 176.69,
+        "y": 120
+      },
+      "thickness": 14.18
+    },
+    {
+      "start": {
+        "x": 261.73,
+        "y": 120
+      },
+      "end": {
+        "x": 358.11,
+        "y": 120
+      },
+      "thickness": 14.18
+    },
+    {
+      "start": {
+        "x": 448.82,
+        "y": 120
+      },
+      "end": {
+        "x": 573.54,
+        "y": 120
+      },
+      "thickness": 14.18
+    },
+    {
+      "start": {
+        "x": 120,
+        "y": 460.16
+      },
+      "end": {
+        "x": 290.08,
+        "y": 460.16
+      },
+      "thickness": 14.17
+    },
+    {
+      "start": {
+        "x": 460.16,
+        "y": 460.16
+      },
+      "end": {
+        "x": 573.54,
+        "y": 460.16
+      },
+      "thickness": 14.17
+    },
+    {
+      "start": {
+        "x": 573.55,
+        "y": 120
+      },
+      "end": {
+        "x": 573.54,
+        "y": 205.04
+      },
+      "thickness": 14.17
+    },
+    {
+      "start": {
+        "x": 573.54,
+        "y": 318.42
+      },
+      "end": {
+        "x": 573.54,
+        "y": 460.16
+      },
+      "thickness": 14.17
+    },
+    {
+      "start": {
+        "x": 346.77,
+        "y": 127.09
+      },
+      "end": {
+        "x": 346.77,
+        "y": 205.04
+      },
+      "thickness": 6.8
+    },
+    {
+      "start": {
+        "x": 346.77,
+        "y": 256.06
+      },
+      "end": {
+        "x": 346.77,
+        "y": 346.77
+      },
+      "thickness": 6.8
+    },
+    {
+      "start": {
+        "x": 346.77,
+        "y": 403.46
+      },
+      "end": {
+        "x": 346.77,
+        "y": 453.07
+      },
+      "thickness": 6.8
+    },
+    {
+      "start": {
+        "x": 120,
+        "y": 120
+      },
+      "end": {
+        "x": 120,
+        "y": 233.39
+      },
+      "thickness": 14.18
+    },
+    {
+      "start": {
+        "x": 120,
+        "y": 284.41
+      },
+      "end": {
+        "x": 120,
+        "y": 460.16
+      },
+      "thickness": 14.18
+    }
+  ],
+  "openings": [
+    {
+      "kind": "Window",
+      "start": {
+        "x": 176.69,
+        "y": 120
+      },
+      "end": {
+        "x": 261.73,
+        "y": 120
+      }
+    },
+    {
+      "kind": "Door",
+      "start": {
+        "x": 358.11,
+        "y": 120
+      },
+      "end": {
+        "x": 448.82,
+        "y": 120
+      }
+    },
+    {
+      "kind": "Window",
+      "start": {
+        "x": 290.08,
+        "y": 460.16
+      },
+      "end": {
+        "x": 460.16,
+        "y": 460.16
+      }
+    },
+    {
+      "kind": "Window",
+      "start": {
+        "x": 573.54,
+        "y": 205.04
+      },
+      "end": {
+        "x": 573.54,
+        "y": 318.42
+      }
+    },
+    {
+      "kind": "Opening",
+      "start": {
+        "x": 346.77,
+        "y": 205.04
+      },
+      "end": {
+        "x": 346.77,
+        "y": 256.06
+      }
+    },
+    {
+      "kind": "Opening",
+      "start": {
+        "x": 346.77,
+        "y": 346.77
+      },
+      "end": {
+        "x": 346.77,
+        "y": 403.46
+      }
+    },
+    {
+      "kind": "Door",
+      "start": {
+        "x": 120,
+        "y": 233.39
+      },
+      "end": {
+        "x": 120,
+        "y": 284.41
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "labels": [
+        "Ndenja"
+      ],
+      "labelledAreaSquareMeters": null,
+      "centerlineAreaSquareMeters": 24,
+      "innerAreaSquareMeters": 21.936,
+      "innerPerimeterMeters": 19.13,
+      "centerline": [
+        {
+          "x": 120,
+          "y": 120
+        },
+        {
+          "x": 346.77,
+          "y": 120
+        },
+        {
+          "x": 346.77,
+          "y": 460.16
+        },
+        {
+          "x": 120,
+          "y": 460.16
+        }
+      ]
+    },
+    {
+      "labels": [
+        "Kuzhina"
+      ],
+      "labelledAreaSquareMeters": null,
+      "centerlineAreaSquareMeters": 24,
+      "innerAreaSquareMeters": 21.937,
+      "innerPerimeterMeters": 19.13,
+      "centerline": [
+        {
+          "x": 346.77,
+          "y": 120
+        },
+        {
+          "x": 573.55,
+          "y": 120
+        },
+        {
+          "x": 573.54,
+          "y": 460.16
+        },
+        {
+          "x": 346.77,
+          "y": 460.16
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "scale": {
+    "outcome": "Unresolved",
+    "ratio": null,
+    "noteRatios": [
+      50
+    ],
+    "suggestedRatio": null,
+    "issue": "The scale note 1:50 could not be checked: no written dimension was found next to a drawn line.",
+    "dimensions": []
+  }
+}

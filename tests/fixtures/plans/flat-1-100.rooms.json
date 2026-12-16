@@ -1,0 +1,136 @@
+{
+ "metersPerPoint": 0.035277777777777776,
+ "rooms": [
+  {
+   "id": 1,
+   "centerline": [
+    {
+     "x": 123.55,
+     "y": 123.54
+    },
+    {
+     "x": 261.73,
+     "y": 123.54
+    },
+    {
+     "x": 261.73,
+     "y": 286.53
+    },
+    {
+     "x": 123.54,
+     "y": 286.53
+    }
+   ],
+   "floor": [
+    {
+     "x": 127.09,
+     "y": 127.08
+    },
+    {
+     "x": 260.03,
+     "y": 127.08
+    },
+    {
+     "x": 260.03,
+     "y": 282.98
+    },
+    {
+     "x": 127.09,
+     "y": 282.98
+    }
+   ],
+   "centerlineAreaSquareMeters": 28.03,
+   "floorAreaSquareMeters": 25.793,
+   "floorPerimeterMeters": 20.379,
+   "wallIds": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "gaps": [
+    {
+     "wallId": 1,
+     "gapId": 1,
+     "openingId": 1,
+     "kind": "window"
+    },
+    {
+     "wallId": 4,
+     "gapId": 2,
+     "openingId": 2,
+     "kind": "door"
+    }
+   ],
+   "labels": [
+    "Dhoma"
+   ],
+   "writtenAreaSquareMeters": 25.8,
+   "confidence": 0.95,
+   "evidence": "Closed area between walls, measured inside the wall faces. Matches the written area 25.80 m\u00b2."
+  },
+  {
+   "id": 2,
+   "centerline": [
+    {
+     "x": 261.73,
+     "y": 123.54
+    },
+    {
+     "x": 399.92,
+     "y": 123.54
+    },
+    {
+     "x": 399.92,
+     "y": 286.53
+    },
+    {
+     "x": 261.73,
+     "y": 286.53
+    }
+   ],
+   "floor": [
+    {
+     "x": 263.43,
+     "y": 127.08
+    },
+    {
+     "x": 396.38,
+     "y": 127.08
+    },
+    {
+     "x": 396.38,
+     "y": 282.98
+    },
+    {
+     "x": 263.43,
+     "y": 282.98
+    }
+   ],
+   "centerlineAreaSquareMeters": 28.031,
+   "floorAreaSquareMeters": 25.795,
+   "floorPerimeterMeters": 20.38,
+   "wallIds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "gaps": [
+    {
+     "wallId": 4,
+     "gapId": 2,
+     "openingId": 2,
+     "kind": "door"
+    }
+   ],
+   "labels": [
+    "Kuzhina"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  }
+ ],
+ "notes": []
+}

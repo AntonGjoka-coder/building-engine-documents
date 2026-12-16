@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/documents/">
+    <File Path="documents/Dockerfile" />
+    <Project Path="documents/src/BuildingEngine.Documents/BuildingEngine.Documents.csproj" />
+    <Project Path="documents/tests/BuildingEngine.Documents.Tests/BuildingEngine.Documents.Tests.csproj" />
+  </Folder>
+  <Folder Name="/scale/">
+    <File Path="scale/Dockerfile" />
+    <Project Path="scale/src/BuildingEngine.Scale/BuildingEngine.Scale.csproj" />
+    <Project Path="scale/tests/BuildingEngine.Scale.Tests/BuildingEngine.Scale.Tests.csproj" />
+  </Folder>
+</Solution>

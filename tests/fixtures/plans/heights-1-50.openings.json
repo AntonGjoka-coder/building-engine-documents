@@ -1,0 +1,157 @@
+{
+ "metersPerPoint": 0.017638888888888888,
+ "openings": [
+  {
+   "id": 1,
+   "wallId": 1,
+   "gapId": 1,
+   "kind": "window",
+   "start": {
+    "x": 176.69,
+    "y": 120
+   },
+   "end": {
+    "x": 261.73,
+    "y": 120
+   },
+   "widthMeters": 1.5,
+   "wallThicknessMeters": 0.2501,
+   "confidence": 0.85,
+   "evidence": "Gap in the wall with 2 glazing line(s) along it.",
+   "swing": null
+  },
+  {
+   "id": 2,
+   "wallId": 1,
+   "gapId": 2,
+   "kind": "door",
+   "start": {
+    "x": 358.11,
+    "y": 120
+   },
+   "end": {
+    "x": 448.82,
+    "y": 120
+   },
+   "widthMeters": 1.6,
+   "wallThicknessMeters": 0.2501,
+   "confidence": 0.9,
+   "evidence": "Gap in the wall with two swing arcs (a double door).",
+   "swing": {
+    "leaves": 2,
+    "hinge": "both",
+    "opensToward": {
+     "x": 0,
+     "y": 1
+    },
+    "leafWidthMeters": 0.8
+   }
+  },
+  {
+   "id": 3,
+   "wallId": 2,
+   "gapId": 3,
+   "kind": "window",
+   "start": {
+    "x": 290.08,
+    "y": 460.16
+   },
+   "end": {
+    "x": 460.16,
+    "y": 460.16
+   },
+   "widthMeters": 3,
+   "wallThicknessMeters": 0.2499,
+   "confidence": 0.85,
+   "evidence": "Gap in the wall with 3 glazing line(s) along it.",
+   "swing": null
+  },
+  {
+   "id": 4,
+   "wallId": 3,
+   "gapId": 4,
+   "kind": "window",
+   "start": {
+    "x": 573.54,
+    "y": 205.04
+   },
+   "end": {
+    "x": 573.54,
+    "y": 318.42
+   },
+   "widthMeters": 1.9999,
+   "wallThicknessMeters": 0.2499,
+   "confidence": 0.7,
+   "evidence": "Gap in the wall with 1 glazing line(s) along it.",
+   "swing": null
+  },
+  {
+   "id": 5,
+   "wallId": 4,
+   "gapId": 5,
+   "kind": "door",
+   "start": {
+    "x": 346.77,
+    "y": 205.04
+   },
+   "end": {
+    "x": 346.77,
+    "y": 256.06
+   },
+   "widthMeters": 0.8999,
+   "wallThicknessMeters": 0.1199,
+   "confidence": 0.6,
+   "evidence": "Lines on a door layer at the gap but no swing arc (a sliding or folding door?).",
+   "swing": null
+  },
+  {
+   "id": 6,
+   "wallId": 4,
+   "gapId": 6,
+   "kind": "passage",
+   "start": {
+    "x": 346.77,
+    "y": 346.77
+   },
+   "end": {
+    "x": 346.77,
+    "y": 403.46
+   },
+   "widthMeters": 0.9999,
+   "wallThicknessMeters": 0.1199,
+   "confidence": 0.5,
+   "evidence": "Gap in the wall with no door or window symbol.",
+   "swing": null
+  },
+  {
+   "id": 7,
+   "wallId": 5,
+   "gapId": 7,
+   "kind": "door",
+   "start": {
+    "x": 120,
+    "y": 233.39
+   },
+   "end": {
+    "x": 120,
+    "y": 284.41
+   },
+   "widthMeters": 0.8999,
+   "wallThicknessMeters": 0.2501,
+   "confidence": 0.9,
+   "evidence": "Gap in the wall with a door swing arc.",
+   "swing": {
+    "leaves": 1,
+    "hinge": "end",
+    "opensToward": {
+     "x": -1,
+     "y": 0
+    },
+    "leafWidthMeters": 0.8999
+   }
+  }
+ ],
+ "notes": [
+  "2 opening(s) were decided without a drawn door or window symbol; check them on the plan."
+ ]
+}

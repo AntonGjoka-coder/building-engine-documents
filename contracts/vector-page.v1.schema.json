@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://building-engine/contracts/vector-page.v1.schema.json",
+  "title": "Vector page v1",
+  "description": "Everything drawn on one PDF page. Page frame: PDF points (1/72 inch), origin at the top-left of the page as displayed (rotation applied), x right, y down. Produced by the Documents service, read by analysis steps.",
+  "type": "object",
+  "required": ["number", "width", "height", "rotation", "layers", "segments", "texts"],
+  "additionalProperties": false,
+  "properties": {
+    "number": { "type": "integer", "minimum": 1, "description": "Page number, from 1." },
+    "width": { "type": "number", "exclusiveMinimum": 0 },
+    "height": { "type": "number", "exclusiveMinimum": 0 },
+    "rotation": { "enum": [0, 90, 180, 270], "description": "The page's /Rotate, clockwise." },
+    "layers": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Names of the PDF's layers (optional content groups, e.g. CAD layers). Empty when the PDF has none."
+    },
+    "segments": {
+      "type": "array",
+      "description": "Straight pieces of drawn line: [x1, y1, x2, y2, lineWidth, flags, layer]. Flags: 1 = piece of a flattened curve, 2 = filled shape. Layer indexes 'layers', or -1.",
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          { "type": "number" }, { "type": "number" }, { "type": "number" }, { "type": "number" },
+          { "type": "number", "minimum": 0 },
+          { "type": "integer", "minimum": 0, "maximum": 3 },
+          { "type": "integer", "minimum": -1 }
+        ],
+        "minItems": 7,
+        "maxItems": 7
+      }
+    },
+    "texts": {
+      "type": "array",
+      "description": "Words with their box: [text, x, y, width, height, angle]. x, y is the top-left of the box; angle is the reading direction in degrees, folded into [0, 180).",
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          { "type": "string" },
+          { "type": "number" }, { "type": "number" },
+          { "type": "number", "minimum": 0 }, { "type": "number", "minimum": 0 },
+          { "type": "number" }
+        ],
+        "minItems": 6,
+        "maxItems": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "source": "BluepriceAPI main 68e9b8c: PdfPigVectorExtractor \u002B VectorPageSerializer \u002B PlanGeometryAnalyzer",
+  "plan": "dimensions-1-50-rotated.pdf",
+  "page": 1,
+  "metersPerPoint": 0.017638888888888888,
+  "walls": [
+    {
+      "start": {
+        "x": 730.39,
+        "y": 495.12
+      },
+      "end": {
+        "x": 1070.55,
+        "y": 495.12
+      },
+      "thickness": 14.17
+    },
+    {
+      "start": {
+        "x": 737.48,
+        "y": 729.68
+      },
+      "end": {
+        "x": 1063.46,
+        "y": 729.68
+      },
+      "thickness": 29.77
+    },
+    {
+      "start": {
+        "x": 1070.55,
+        "y": 495.12
+      },
+      "end": {
+        "x": 1070.55,
+        "y": 721.89
+      },
+      "thickness": 14.18
+    },
+    {
+      "start": {
+        "x": 730.4,
+        "y": 495.12
+      },
+      "end": {
+        "x": 730.4,
+        "y": 721.89
+      },
+      "thickness": 14.17
+    }
+  ],
+  "openings": [],
+  "rooms": [
+    {
+      "labels": [
+        "a m o h D"
+      ],
+      "labelledAreaSquareMeters": null,
+      "centerlineAreaSquareMeters": 24.825,
+      "innerAreaSquareMeters": 21.562,
+      "innerPerimeterMeters": 19,
+      "centerline": [
+        {
+          "x": 1070.55,
+          "y": 495.12
+        },
+        {
+          "x": 730.4,
+          "y": 495.12
+        },
+        {
+          "x": 730.4,
+          "y": 729.68
+        },
+        {
+          "x": 1070.55,
+          "y": 729.68
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "scale": {
+    "outcome": "Unresolved",
+    "ratio": null,
+    "noteRatios": [],
+    "suggestedRatio": null,
+    "issue": "No scale note (for example \u00221:100\u0022) was found on the page.",
+    "dimensions": []
+  }
+}

@@ -1,0 +1,293 @@
+{
+ "metersPerPoint": 0.017638888888888888,
+ "rooms": [
+  {
+   "id": 1,
+   "centerline": [
+    {
+     "x": 120,
+     "y": 120
+    },
+    {
+     "x": 318.43,
+     "y": 120
+    },
+    {
+     "x": 318.43,
+     "y": 290.08
+    },
+    {
+     "x": 120,
+     "y": 290.08
+    }
+   ],
+   "floor": [
+    {
+     "x": 127.09,
+     "y": 127.09
+    },
+    {
+     "x": 315.02,
+     "y": 127.09
+    },
+    {
+     "x": 315.02,
+     "y": 286.68
+    },
+    {
+     "x": 127.09,
+     "y": 286.68
+    }
+   ],
+   "centerlineAreaSquareMeters": 10.5,
+   "floorAreaSquareMeters": 9.331,
+   "floorPerimeterMeters": 12.26,
+   "wallIds": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "gaps": [
+    {
+     "wallId": 5,
+     "gapId": 5,
+     "openingId": 5,
+     "kind": "door"
+    }
+   ],
+   "labels": [
+    "LAV",
+    "Banjo",
+    "DUSH"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  },
+  {
+   "id": 2,
+   "centerline": [
+    {
+     "x": 318.43,
+     "y": 120
+    },
+    {
+     "x": 630.24,
+     "y": 120
+    },
+    {
+     "x": 630.24,
+     "y": 290.08
+    },
+    {
+     "x": 318.43,
+     "y": 290.08
+    }
+   ],
+   "floor": [
+    {
+     "x": 321.83,
+     "y": 127.09
+    },
+    {
+     "x": 623.16,
+     "y": 127.09
+    },
+    {
+     "x": 623.16,
+     "y": 286.68
+    },
+    {
+     "x": 321.83,
+     "y": 286.68
+    }
+   ],
+   "centerlineAreaSquareMeters": 16.5,
+   "floorAreaSquareMeters": 14.962,
+   "floorPerimeterMeters": 16.26,
+   "wallIds": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "gaps": [
+    {
+     "wallId": 1,
+     "gapId": 1,
+     "openingId": 1,
+     "kind": "window"
+    },
+    {
+     "wallId": 2,
+     "gapId": 2,
+     "openingId": 2,
+     "kind": "passage"
+    },
+    {
+     "wallId": 5,
+     "gapId": 5,
+     "openingId": 5,
+     "kind": "door"
+    }
+   ],
+   "labels": [
+    "FRIGO",
+    "Kuzhina"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  },
+  {
+   "id": 3,
+   "centerline": [
+    {
+     "x": 120,
+     "y": 290.08
+    },
+    {
+     "x": 318.43,
+     "y": 290.08
+    },
+    {
+     "x": 318.42,
+     "y": 516.85
+    },
+    {
+     "x": 120,
+     "y": 516.85
+    }
+   ],
+   "floor": [
+    {
+     "x": 127.09,
+     "y": 293.48
+    },
+    {
+     "x": 315.02,
+     "y": 293.48
+    },
+    {
+     "x": 315.02,
+     "y": 509.76
+    },
+    {
+     "x": 127.09,
+     "y": 509.76
+    }
+   ],
+   "centerlineAreaSquareMeters": 14,
+   "floorAreaSquareMeters": 12.646,
+   "floorPerimeterMeters": 14.26,
+   "wallIds": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "gaps": [
+    {
+     "wallId": 5,
+     "gapId": 6,
+     "openingId": 6,
+     "kind": "door"
+    },
+    {
+     "wallId": 6,
+     "gapId": 7,
+     "openingId": 7,
+     "kind": "window"
+    }
+   ],
+   "labels": [
+    "Dhoma gjumi"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  },
+  {
+   "id": 4,
+   "centerline": [
+    {
+     "x": 318.43,
+     "y": 290.08
+    },
+    {
+     "x": 630.24,
+     "y": 290.08
+    },
+    {
+     "x": 630.23,
+     "y": 516.85
+    },
+    {
+     "x": 318.42,
+     "y": 516.85
+    }
+   ],
+   "floor": [
+    {
+     "x": 321.83,
+     "y": 293.48
+    },
+    {
+     "x": 623.15,
+     "y": 293.48
+    },
+    {
+     "x": 623.15,
+     "y": 509.76
+    },
+    {
+     "x": 321.83,
+     "y": 509.76
+    }
+   ],
+   "centerlineAreaSquareMeters": 22,
+   "floorAreaSquareMeters": 20.276,
+   "floorPerimeterMeters": 18.26,
+   "wallIds": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "gaps": [
+    {
+     "wallId": 2,
+     "gapId": 2,
+     "openingId": 2,
+     "kind": "passage"
+    },
+    {
+     "wallId": 3,
+     "gapId": 3,
+     "openingId": 3,
+     "kind": "door"
+    },
+    {
+     "wallId": 3,
+     "gapId": 4,
+     "openingId": 4,
+     "kind": "window"
+    },
+    {
+     "wallId": 5,
+     "gapId": 6,
+     "openingId": 6,
+     "kind": "door"
+    }
+   ],
+   "labels": [
+    "Ndenja"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  }
+ ],
+ "notes": []
+}

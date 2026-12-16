@@ -7,10 +7,10 @@ scale (never applied, for a person to confirm). Every dimension checked is liste
 stored.
 
 ```bash
-dotnet run --project services/scale/src/BuildingEngine.Scale     # http://localhost:5105
+dotnet run --project scale/src/BuildingEngine.Scale     # http://localhost:5105
 python3 -c 'import json; print(json.dumps({"page": json.load(open("tests/fixtures/plans/dimensions-1-50.vector.json"))}))' \
   | curl -s -H 'Content-Type: application/json' --data-binary @- http://localhost:5105/api/v1/scale/resolve
-dotnet test services/scale/tests/BuildingEngine.Scale.Tests
+dotnet test scale/tests/BuildingEngine.Scale.Tests
 ```
 
 ## Parts

@@ -1,0 +1,126 @@
+{
+ "metersPerPoint": 0.017638888888888888,
+ "walls": [
+  {
+   "id": 1,
+   "start": {
+    "x": 495.12,
+    "y": 120
+   },
+   "end": {
+    "x": 729.68,
+    "y": 120
+   },
+   "thickness": 14.18,
+   "thicknessMeters": 0.2501,
+   "lengthMeters": 4.1376,
+   "glazed": false,
+   "segments": [
+    {
+     "id": 1,
+     "start": {
+      "x": 495.12,
+      "y": 120
+     },
+     "end": {
+      "x": 721.89,
+      "y": 120
+     },
+     "lengthMeters": 4
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "id": 2,
+   "start": {
+    "x": 495.12,
+    "y": 460.16
+   },
+   "end": {
+    "x": 729.68,
+    "y": 460.16
+   },
+   "thickness": 14.17,
+   "thicknessMeters": 0.2499,
+   "lengthMeters": 4.1376,
+   "glazed": false,
+   "segments": [
+    {
+     "id": 2,
+     "start": {
+      "x": 495.12,
+      "y": 460.16
+     },
+     "end": {
+      "x": 721.89,
+      "y": 460.16
+     },
+     "lengthMeters": 4
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "id": 3,
+   "start": {
+    "x": 495.12,
+    "y": 120
+   },
+   "end": {
+    "x": 495.12,
+    "y": 460.16
+   },
+   "thickness": 14.17,
+   "thicknessMeters": 0.2499,
+   "lengthMeters": 6,
+   "glazed": false,
+   "segments": [
+    {
+     "id": 3,
+     "start": {
+      "x": 495.12,
+      "y": 120
+     },
+     "end": {
+      "x": 495.12,
+      "y": 460.16
+     },
+     "lengthMeters": 6
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "id": 4,
+   "start": {
+    "x": 729.68,
+    "y": 120
+   },
+   "end": {
+    "x": 729.68,
+    "y": 460.16
+   },
+   "thickness": 29.77,
+   "thicknessMeters": 0.5251,
+   "lengthMeters": 6,
+   "glazed": false,
+   "segments": [
+    {
+     "id": 4,
+     "start": {
+      "x": 729.68,
+      "y": 127.09
+     },
+     "end": {
+      "x": 729.68,
+      "y": 453.07
+     },
+     "lengthMeters": 5.7499
+    }
+   ],
+   "gaps": []
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://building-engine/contracts/scale-resolution.v1.schema.json",
+  "title": "Scale resolution v1",
+  "description": "A page's drawing scale as the Scale service reads it from a vector-page v1: established only when one scale note and the written dimensions agree; otherwise unresolved, with the reason and, when the dimensions strongly favour another scale, a ratio for a person to confirm. A scale is never assumed.",
+  "type": "object",
+  "required": ["outcome", "ratio", "scale", "metersPerPoint", "noteRatios", "suggestedRatio", "suggestedAgreeing", "dimensions", "issue"],
+  "additionalProperties": false,
+  "$defs": {
+    "dimension": {
+      "type": "object",
+      "description": "A written number measured against the line it sits beside.",
+      "required": ["text", "drawnLengthPoints", "valueMeters", "impliedRatio", "agrees", "fittingRatios"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string" },
+        "drawnLengthPoints": { "type": "number", "exclusiveMinimum": 0 },
+        "valueMeters": { "type": "number", "exclusiveMinimum": 0, "description": "The reading (m, cm or mm) closest to the note's ratio." },
+        "impliedRatio": { "type": "number", "exclusiveMinimum": 0 },
+        "agrees": { "type": "boolean", "description": "Within 1% of the note's ratio." },
+        "fittingRatios": { "type": "array", "items": { "type": "integer" }, "description": "Every common ratio the dimension fits within 1%." }
+      }
+    }
+  },
+  "properties": {
+    "outcome": { "type": "string", "enum": ["established", "unresolved"] },
+    "ratio": { "type": ["integer", "null"], "minimum": 1, "description": "N of 1:N when established." },
+    "scale": { "type": ["string", "null"], "description": "\"1:N\" when established." },
+    "metersPerPoint": { "type": ["number", "null"], "exclusiveMinimum": 0, "description": "Metres in the world per point on the page, when established." },
+    "noteRatios": { "type": "array", "items": { "type": "integer" }, "description": "Every scale written on the page." },
+    "suggestedRatio": { "type": ["integer", "null"], "description": "When unresolved: a ratio many dimensions agree with, for a person to confirm. Never applied automatically." },
+    "suggestedAgreeing": { "type": "integer", "minimum": 0 },
+    "dimensions": { "type": "array", "items": { "$ref": "#/$defs/dimension" } },
+    "issue": { "type": ["string", "null"], "description": "Why the scale is unresolved." }
+  }
+}

@@ -1,0 +1,179 @@
+{
+ "metersPerPoint": 0.017638888888888888,
+ "rooms": [
+  {
+   "id": 1,
+   "centerline": [
+    {
+     "x": 120,
+     "y": 120
+    },
+    {
+     "x": 346.77,
+     "y": 120
+    },
+    {
+     "x": 346.77,
+     "y": 460.16
+    },
+    {
+     "x": 120,
+     "y": 460.16
+    }
+   ],
+   "floor": [
+    {
+     "x": 127.09,
+     "y": 127.09
+    },
+    {
+     "x": 343.37,
+     "y": 127.09
+    },
+    {
+     "x": 343.37,
+     "y": 453.08
+    },
+    {
+     "x": 127.09,
+     "y": 453.08
+    }
+   ],
+   "centerlineAreaSquareMeters": 24,
+   "floorAreaSquareMeters": 21.936,
+   "floorPerimeterMeters": 19.13,
+   "wallIds": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "gaps": [
+    {
+     "wallId": 1,
+     "gapId": 1,
+     "openingId": 1,
+     "kind": "window"
+    },
+    {
+     "wallId": 4,
+     "gapId": 5,
+     "openingId": 5,
+     "kind": "door"
+    },
+    {
+     "wallId": 4,
+     "gapId": 6,
+     "openingId": 6,
+     "kind": "passage"
+    },
+    {
+     "wallId": 5,
+     "gapId": 7,
+     "openingId": 7,
+     "kind": "door"
+    }
+   ],
+   "labels": [
+    "150/140",
+    "hp=90",
+    "90/210",
+    "Ndenja"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  },
+  {
+   "id": 2,
+   "centerline": [
+    {
+     "x": 346.77,
+     "y": 120
+    },
+    {
+     "x": 573.55,
+     "y": 120
+    },
+    {
+     "x": 573.54,
+     "y": 460.16
+    },
+    {
+     "x": 346.77,
+     "y": 460.16
+    }
+   ],
+   "floor": [
+    {
+     "x": 350.17,
+     "y": 127.09
+    },
+    {
+     "x": 566.46,
+     "y": 127.09
+    },
+    {
+     "x": 566.46,
+     "y": 453.08
+    },
+    {
+     "x": 350.17,
+     "y": 453.08
+    }
+   ],
+   "centerlineAreaSquareMeters": 24.001,
+   "floorAreaSquareMeters": 21.937,
+   "floorPerimeterMeters": 19.13,
+   "wallIds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "gaps": [
+    {
+     "wallId": 1,
+     "gapId": 2,
+     "openingId": 2,
+     "kind": "door"
+    },
+    {
+     "wallId": 2,
+     "gapId": 3,
+     "openingId": 3,
+     "kind": "window"
+    },
+    {
+     "wallId": 3,
+     "gapId": 4,
+     "openingId": 4,
+     "kind": "window"
+    },
+    {
+     "wallId": 4,
+     "gapId": 5,
+     "openingId": 5,
+     "kind": "door"
+    },
+    {
+     "wallId": 4,
+     "gapId": 6,
+     "openingId": 6,
+     "kind": "passage"
+    }
+   ],
+   "labels": [
+    "160/220",
+    "90/210",
+    "200/150 hp=80",
+    "Kuzhina",
+    "h=2.60"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  }
+ ],
+ "notes": []
+}

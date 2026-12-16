@@ -1,0 +1,208 @@
+{
+ "metersPerPoint": 0.035277777777777776,
+ "walls": [
+  {
+   "id": 1,
+   "start": {
+    "x": 123.55,
+    "y": 123.54
+   },
+   "end": {
+    "x": 399.92,
+    "y": 123.54
+   },
+   "thickness": 7.09,
+   "thicknessMeters": 0.2501,
+   "lengthMeters": 9.7499,
+   "glazed": false,
+   "segments": [
+    {
+     "id": 1,
+     "start": {
+      "x": 127.09,
+      "y": 123.54
+     },
+     "end": {
+      "x": 176.69,
+      "y": 123.54
+     },
+     "lengthMeters": 1.7498
+    },
+    {
+     "id": 2,
+     "start": {
+      "x": 210.71,
+      "y": 123.54
+     },
+     "end": {
+      "x": 396.38,
+      "y": 123.54
+     },
+     "lengthMeters": 6.55
+    }
+   ],
+   "gaps": [
+    {
+     "id": 1,
+     "start": {
+      "x": 176.69,
+      "y": 123.54
+     },
+     "end": {
+      "x": 210.71,
+      "y": 123.54
+     },
+     "widthMeters": 1.2002
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": {
+    "x": 123.54,
+    "y": 286.53
+   },
+   "end": {
+    "x": 399.92,
+    "y": 286.53
+   },
+   "thickness": 7.09,
+   "thicknessMeters": 0.2501,
+   "lengthMeters": 9.7499,
+   "glazed": false,
+   "segments": [
+    {
+     "id": 3,
+     "start": {
+      "x": 127.09,
+      "y": 286.53
+     },
+     "end": {
+      "x": 396.38,
+      "y": 286.53
+     },
+     "lengthMeters": 9.5
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "id": 3,
+   "start": {
+    "x": 399.92,
+    "y": 123.54
+   },
+   "end": {
+    "x": 399.92,
+    "y": 286.53
+   },
+   "thickness": 7.08,
+   "thicknessMeters": 0.2498,
+   "lengthMeters": 5.7499,
+   "glazed": false,
+   "segments": [
+    {
+     "id": 4,
+     "start": {
+      "x": 399.92,
+      "y": 127.09
+     },
+     "end": {
+      "x": 399.92,
+      "y": 282.99
+     },
+     "lengthMeters": 5.4998
+    }
+   ],
+   "gaps": []
+  },
+  {
+   "id": 4,
+   "start": {
+    "x": 261.73,
+    "y": 123.54
+   },
+   "end": {
+    "x": 261.73,
+    "y": 286.53
+   },
+   "thickness": 3.4,
+   "thicknessMeters": 0.1199,
+   "lengthMeters": 5.7499,
+   "glazed": false,
+   "segments": [
+    {
+     "id": 5,
+     "start": {
+      "x": 261.73,
+      "y": 127.09
+     },
+     "end": {
+      "x": 261.73,
+      "y": 176.69
+     },
+     "lengthMeters": 1.7498
+    },
+    {
+     "id": 6,
+     "start": {
+      "x": 261.73,
+      "y": 202.21
+     },
+     "end": {
+      "x": 261.73,
+      "y": 282.99
+     },
+     "lengthMeters": 2.8497
+    }
+   ],
+   "gaps": [
+    {
+     "id": 2,
+     "start": {
+      "x": 261.73,
+      "y": 176.69
+     },
+     "end": {
+      "x": 261.73,
+      "y": 202.21
+     },
+     "widthMeters": 0.9003
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": {
+    "x": 123.55,
+    "y": 123.54
+   },
+   "end": {
+    "x": 123.54,
+    "y": 286.53
+   },
+   "thickness": 7.09,
+   "thicknessMeters": 0.2501,
+   "lengthMeters": 5.7499,
+   "glazed": false,
+   "segments": [
+    {
+     "id": 7,
+     "start": {
+      "x": 123.55,
+      "y": 127.09
+     },
+     "end": {
+      "x": 123.54,
+      "y": 282.99
+     },
+     "lengthMeters": 5.4998
+    }
+   ],
+   "gaps": []
+  }
+ ],
+ "notes": [
+  "1 group(s) of closely spaced parallel lines were not read as walls (hatching or layered walls); check them on the plan."
+ ]
+}

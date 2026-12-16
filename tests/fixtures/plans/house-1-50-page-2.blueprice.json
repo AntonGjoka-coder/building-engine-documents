@@ -1,0 +1,209 @@
+{
+  "source": "BluepriceAPI main 68e9b8c: PdfPigVectorExtractor \u002B VectorPageSerializer \u002B PlanGeometryAnalyzer",
+  "plan": "house-1-50-page-2.pdf",
+  "page": 2,
+  "metersPerPoint": 0.017638888888888888,
+  "walls": [
+    {
+      "start": {
+        "x": 120,
+        "y": 120
+      },
+      "end": {
+        "x": 800.32,
+        "y": 120
+      },
+      "thickness": 17
+    },
+    {
+      "start": {
+        "x": 120,
+        "y": 573.54
+      },
+      "end": {
+        "x": 800.32,
+        "y": 573.54
+      },
+      "thickness": 17.01
+    },
+    {
+      "start": {
+        "x": 545.2,
+        "y": 205.04
+      },
+      "end": {
+        "x": 692.49,
+        "y": 290.08
+      },
+      "thickness": 11.34
+    },
+    {
+      "start": {
+        "x": 800.32,
+        "y": 120
+      },
+      "end": {
+        "x": 800.32,
+        "y": 573.54
+      },
+      "thickness": 17.01
+    },
+    {
+      "start": {
+        "x": 460.16,
+        "y": 128.5
+      },
+      "end": {
+        "x": 460.16,
+        "y": 205.04
+      },
+      "thickness": 8.5
+    },
+    {
+      "start": {
+        "x": 460.16,
+        "y": 256.06
+      },
+      "end": {
+        "x": 460.16,
+        "y": 403.46
+      },
+      "thickness": 8.5
+    },
+    {
+      "start": {
+        "x": 460.16,
+        "y": 454.49
+      },
+      "end": {
+        "x": 460.16,
+        "y": 565.04
+      },
+      "thickness": 8.5
+    },
+    {
+      "start": {
+        "x": 120,
+        "y": 120
+      },
+      "end": {
+        "x": 120,
+        "y": 290.08
+      },
+      "thickness": 17
+    },
+    {
+      "start": {
+        "x": 120,
+        "y": 346.77
+      },
+      "end": {
+        "x": 120,
+        "y": 573.54
+      },
+      "thickness": 17
+    }
+  ],
+  "openings": [
+    {
+      "kind": "Opening",
+      "start": {
+        "x": 460.16,
+        "y": 205.04
+      },
+      "end": {
+        "x": 460.16,
+        "y": 256.06
+      }
+    },
+    {
+      "kind": "Opening",
+      "start": {
+        "x": 460.16,
+        "y": 403.46
+      },
+      "end": {
+        "x": 460.16,
+        "y": 454.49
+      }
+    },
+    {
+      "kind": "Opening",
+      "start": {
+        "x": 120,
+        "y": 290.08
+      },
+      "end": {
+        "x": 120,
+        "y": 346.77
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "labels": [
+        "Ndenja"
+      ],
+      "labelledAreaSquareMeters": null,
+      "centerlineAreaSquareMeters": 48.001,
+      "innerAreaSquareMeters": 44.469,
+      "innerPerimeterMeters": 26.95,
+      "centerline": [
+        {
+          "x": 120,
+          "y": 120
+        },
+        {
+          "x": 460.16,
+          "y": 120
+        },
+        {
+          "x": 460.16,
+          "y": 573.54
+        },
+        {
+          "x": 120,
+          "y": 573.54
+        }
+      ]
+    },
+    {
+      "labels": [
+        "Dhoma gjumi"
+      ],
+      "labelledAreaSquareMeters": null,
+      "centerlineAreaSquareMeters": 48,
+      "innerAreaSquareMeters": 44.468,
+      "innerPerimeterMeters": 26.95,
+      "centerline": [
+        {
+          "x": 460.16,
+          "y": 120
+        },
+        {
+          "x": 800.32,
+          "y": 120
+        },
+        {
+          "x": 800.32,
+          "y": 573.54
+        },
+        {
+          "x": 460.16,
+          "y": 573.54
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "scale": {
+    "outcome": "Unresolved",
+    "ratio": null,
+    "noteRatios": [
+      50
+    ],
+    "suggestedRatio": null,
+    "issue": "The scale note 1:50 could not be checked: no written dimension was found next to a drawn line.",
+    "dimensions": []
+  }
+}

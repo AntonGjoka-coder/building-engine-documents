@@ -1,0 +1,36 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  # Each service tests on its own.
+  test:
+    name: test ${{ matrix.service }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        service: [documents, scale]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - run: |
+          for project in ${{ matrix.service }}/tests/*/*.csproj; do
+            dotnet test "$project" -c Release --logger trx --results-directory TestResults
+          done
+
+  image:
+    name: image ${{ matrix.service }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        service: [documents, scale]
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f ${{ matrix.service }}/Dockerfile -t building-engine-${{ matrix.service }} .

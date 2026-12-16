@@ -1,0 +1,81 @@
+{
+ "metersPerPoint": 0.017638888888888888,
+ "storey": {
+  "height": 2.9,
+  "floorToFloor": null,
+  "source": "note",
+  "label": "Lart\u00ebsia e katit h=2.90 m",
+  "confidence": 0.9,
+  "needsReview": false,
+  "evidence": "\"Lart\u00ebsia e katit h=2.90 m\" gives 2.90 m."
+ },
+ "slab": {
+  "thickness": 0.25,
+  "label": "Soleta b/a 25 cm",
+  "confidence": 0.9,
+  "evidence": "\"Soleta b/a 25 cm\" gives a 0.25 m slab."
+ },
+ "rooms": [
+  {
+   "roomId": 2,
+   "height": 2.6,
+   "label": "h=2.60",
+   "evidence": "\"h=2.60\" is written in the room: its ceiling is at 2.60 m, not 2.90 m."
+  }
+ ],
+ "openings": [
+  {
+   "wallId": 1,
+   "gapId": 1,
+   "writtenWidth": 1.5,
+   "height": 1.4,
+   "sill": 0.9,
+   "label": "150/140",
+   "confidence": 0.85,
+   "evidence": "\"150/140\" is written 0.6 m from this 1.50 m gap: 1.40 m high, 0.90 m above the floor."
+  },
+  {
+   "wallId": 1,
+   "gapId": 2,
+   "writtenWidth": 1.6,
+   "height": 2.2,
+   "sill": null,
+   "label": "160/220",
+   "confidence": 0.85,
+   "evidence": "\"160/220\" is written 0.6 m from this 1.60 m gap: 2.20 m high."
+  },
+  {
+   "wallId": 3,
+   "gapId": 4,
+   "writtenWidth": 2,
+   "height": 1.5,
+   "sill": 0.8,
+   "label": "200/150 hp=80",
+   "confidence": 0.85,
+   "evidence": "\"200/150 hp=80\" is written 1.0 m from this 2.00 m gap: 1.50 m high, 0.80 m above the floor."
+  },
+  {
+   "wallId": 4,
+   "gapId": 5,
+   "writtenWidth": 0.9,
+   "height": 2.1,
+   "sill": null,
+   "label": "90/210",
+   "confidence": 0.85,
+   "evidence": "\"90/210\" is written 0.3 m from this 0.90 m gap: 2.10 m high."
+  },
+  {
+   "wallId": 5,
+   "gapId": 7,
+   "writtenWidth": 0.9,
+   "height": 2.1,
+   "sill": null,
+   "label": "90/210",
+   "confidence": 0.85,
+   "evidence": "\"90/210\" is written 0.4 m from this 0.90 m gap: 2.10 m high."
+  }
+ ],
+ "notes": [
+  "2 of 7 gap(s) have no size tag (\"90/210\") of their width next to them: their heights are the usual ones."
+ ]
+}

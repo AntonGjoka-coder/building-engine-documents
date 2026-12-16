@@ -1,0 +1,122 @@
+{
+  "source": "BluepriceAPI main 68e9b8c: PdfPigVectorExtractor \u002B VectorPageSerializer \u002B PlanGeometryAnalyzer",
+  "plan": "dimensions-1-50.pdf",
+  "page": 1,
+  "metersPerPoint": 0.017638888888888888,
+  "walls": [
+    {
+      "start": {
+        "x": 120,
+        "y": 346.77
+      },
+      "end": {
+        "x": 460.16,
+        "y": 346.77
+      },
+      "thickness": 14.18
+    },
+    {
+      "start": {
+        "x": 127.09,
+        "y": 112.2
+      },
+      "end": {
+        "x": 453.07,
+        "y": 112.2
+      },
+      "thickness": 29.77
+    },
+    {
+      "start": {
+        "x": 460.16,
+        "y": 120
+      },
+      "end": {
+        "x": 460.16,
+        "y": 346.77
+      },
+      "thickness": 14.17
+    },
+    {
+      "start": {
+        "x": 120,
+        "y": 120
+      },
+      "end": {
+        "x": 120,
+        "y": 346.77
+      },
+      "thickness": 14.18
+    }
+  ],
+  "openings": [],
+  "rooms": [
+    {
+      "labels": [
+        "Dhoma"
+      ],
+      "labelledAreaSquareMeters": null,
+      "centerlineAreaSquareMeters": 24.825,
+      "innerAreaSquareMeters": 21.561,
+      "innerPerimeterMeters": 19,
+      "centerline": [
+        {
+          "x": 460.16,
+          "y": 346.77
+        },
+        {
+          "x": 120,
+          "y": 346.77
+        },
+        {
+          "x": 120,
+          "y": 112.2
+        },
+        {
+          "x": 460.16,
+          "y": 112.2
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "scale": {
+    "outcome": "Established",
+    "ratio": 50,
+    "noteRatios": [
+      50
+    ],
+    "suggestedRatio": null,
+    "issue": null,
+    "dimensions": [
+      {
+        "text": "625",
+        "agrees": true
+      },
+      {
+        "text": "5,75",
+        "agrees": true
+      },
+      {
+        "text": "5",
+        "agrees": false
+      },
+      {
+        "text": "2",
+        "agrees": false
+      },
+      {
+        "text": "4",
+        "agrees": false
+      },
+      {
+        "text": "1.20",
+        "agrees": true
+      },
+      {
+        "text": "2400",
+        "agrees": true
+      }
+    ]
+  }
+}

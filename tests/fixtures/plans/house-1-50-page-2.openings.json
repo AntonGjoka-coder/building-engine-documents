@@ -1,0 +1,65 @@
+{
+ "metersPerPoint": 0.017638888888888888,
+ "openings": [
+  {
+   "id": 1,
+   "wallId": 5,
+   "gapId": 1,
+   "kind": "passage",
+   "start": {
+    "x": 460.16,
+    "y": 205.04
+   },
+   "end": {
+    "x": 460.16,
+    "y": 256.06
+   },
+   "widthMeters": 0.8999,
+   "wallThicknessMeters": 0.1499,
+   "confidence": 0.5,
+   "evidence": "Gap in the wall with no door or window symbol.",
+   "swing": null
+  },
+  {
+   "id": 2,
+   "wallId": 5,
+   "gapId": 2,
+   "kind": "passage",
+   "start": {
+    "x": 460.16,
+    "y": 403.46
+   },
+   "end": {
+    "x": 460.16,
+    "y": 454.49
+   },
+   "widthMeters": 0.9001,
+   "wallThicknessMeters": 0.1499,
+   "confidence": 0.5,
+   "evidence": "Gap in the wall with no door or window symbol.",
+   "swing": null
+  },
+  {
+   "id": 3,
+   "wallId": 6,
+   "gapId": 3,
+   "kind": "passage",
+   "start": {
+    "x": 120,
+    "y": 290.08
+   },
+   "end": {
+    "x": 120,
+    "y": 346.77
+   },
+   "widthMeters": 0.9999,
+   "wallThicknessMeters": 0.2999,
+   "confidence": 0.5,
+   "evidence": "Gap in the wall with no door or window symbol.",
+   "swing": null
+  }
+ ],
+ "notes": [
+  "3 opening(s) were decided without a drawn door or window symbol; check them on the plan."
+ ]
+}

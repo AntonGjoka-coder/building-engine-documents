@@ -1,0 +1,61 @@
+{
+ "metersPerPoint": 0.017638888888888888,
+ "rooms": [
+  {
+   "id": 1,
+   "centerline": [
+    {
+     "x": 460.16,
+     "y": 346.77
+    },
+    {
+     "x": 120,
+     "y": 346.77
+    },
+    {
+     "x": 120,
+     "y": 112.2
+    },
+    {
+     "x": 460.16,
+     "y": 112.2
+    }
+   ],
+   "floor": [
+    {
+     "x": 453.08,
+     "y": 339.68
+    },
+    {
+     "x": 127.09,
+     "y": 339.68
+    },
+    {
+     "x": 127.09,
+     "y": 127.08
+    },
+    {
+     "x": 453.08,
+     "y": 127.08
+    }
+   ],
+   "centerlineAreaSquareMeters": 24.826,
+   "floorAreaSquareMeters": 21.562,
+   "floorPerimeterMeters": 19,
+   "wallIds": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "gaps": [],
+   "labels": [
+    "Dhoma"
+   ],
+   "writtenAreaSquareMeters": null,
+   "confidence": 0.8,
+   "evidence": "Closed area between walls, measured inside the wall faces."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,52 @@
+{
+ "metersPerPoint": 0.035277777777777776,
+ "openings": [
+  {
+   "id": 1,
+   "wallId": 1,
+   "gapId": 1,
+   "kind": "window",
+   "start": {
+    "x": 176.69,
+    "y": 123.54
+   },
+   "end": {
+    "x": 210.71,
+    "y": 123.54
+   },
+   "widthMeters": 1.2002,
+   "wallThicknessMeters": 0.2501,
+   "confidence": 0.85,
+   "evidence": "Gap in the wall with 2 glazing line(s) along it.",
+   "swing": null
+  },
+  {
+   "id": 2,
+   "wallId": 4,
+   "gapId": 2,
+   "kind": "door",
+   "start": {
+    "x": 261.73,
+    "y": 176.69
+   },
+   "end": {
+    "x": 261.73,
+    "y": 202.21
+   },
+   "widthMeters": 0.9003,
+   "wallThicknessMeters": 0.1199,
+   "confidence": 0.9,
+   "evidence": "Gap in the wall with a door swing arc.",
+   "swing": {
+    "leaves": 1,
+    "hinge": "start",
+    "opensToward": {
+     "x": 1,
+     "y": 0
+    },
+    "leafWidthMeters": 0.9003
+   }
+  }
+ ],
+ "notes": []
+}
