@@ -1,5 +1,8 @@
+using System.Globalization;
 using System.Security.Cryptography;
+using System.Text;
 using System.Text.Json;
+using BuildingEngine.Documents.Pictures;
 using BuildingEngine.Documents.Vectors;
 
 namespace BuildingEngine.Documents.Storage;
@@ -14,15 +17,16 @@ public sealed class StorageOptions
     public int MaxPages { get; set; } = 500;
 }
 
-public sealed record DocumentInfo(Guid Id, string FileName, string Sha256, long Bytes, int PageCount, DateTimeOffset UploadedAt);
+/// <param name="ScaleRatio">For a page made from a picture, the N of the 1:N it is drawn at; a PDF's scale is read from the page.</param>
+public sealed record DocumentInfo(Guid Id, string FileName, string Sha256, long Bytes, int PageCount, DateTimeOffset UploadedAt, int? ScaleRatio = null);
 
 public sealed record StoredDocument(DocumentInfo Document, bool Duplicate);
 
 public sealed class DocumentRejectedException(string message) : Exception(message);
 
 /// <summary>
-/// Keeps uploaded PDFs on disk with their pages already read: <c>{id}/source.pdf</c>, <c>{id}/document.json</c> and
-/// <c>{id}/pages/{n}.json</c> in the vector-page v1 contract. A file uploaded again (same SHA-256) returns the
+/// Keeps uploaded PDFs and pictures on disk with their pages already read: <c>{id}/source.pdf</c> (or <c>source.picture</c>), <c>{id}/document.json</c> and
+/// <c>{id}/pages/{n}.json</c> in the vector-page v1 contract. A file uploaded again (same SHA-256, and for a picture the same measure) returns the
 /// document already stored. Swap this class for object storage (S3, Azure Blob) when the service is deployed.
 /// </summary>
 public sealed partial class DocumentStore(StorageOptions options, TimeProvider clock, ILogger<DocumentStore> logger) : IDisposable
@@ -30,7 +34,7 @@ public sealed partial class DocumentStore(StorageOptions options, TimeProvider c
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web) { WriteIndented = true };
     private readonly SemaphoreSlim writeLock = new(1, 1);
 
-    public async Task<StoredDocument> SaveAsync(Stream content, string fileName, CancellationToken ct)
+    public async Task<StoredDocument> SaveAsync(Stream content, string fileName, CancellationToken ct, double? areaSquareMeters = null, double? widthMeters = null)
     {
         Directory.CreateDirectory(options.Path);
         var temp = System.IO.Path.Combine(options.Path, $".upload-{Guid.NewGuid():N}.tmp");
@@ -38,6 +42,7 @@ public sealed partial class DocumentStore(StorageOptions options, TimeProvider c
         {
             long bytes;
             string sha;
+            bool picture;
             await using (var file = File.Create(temp))
             {
                 await content.CopyToAsync(file, ct);
@@ -50,13 +55,19 @@ public sealed partial class DocumentStore(StorageOptions options, TimeProvider c
                 file.Position = 0;
                 var header = new byte[5];
                 var read = await file.ReadAtLeastAsync(header, header.Length, throwOnEndOfStream: false, ct);
-                if (read < 5 || !header.AsSpan().SequenceEqual("%PDF-"u8))
+                picture = read == 5 && Picture.IsPicture(header);
+                if (!picture && (read < 5 || !header.AsSpan().SequenceEqual("%PDF-"u8)))
                 {
-                    throw new DocumentRejectedException("The file is not a PDF.");
+                    throw new DocumentRejectedException("The file is not a PDF, a JPEG or a PNG.");
                 }
 
                 file.Position = 0;
                 sha = Convert.ToHexStringLower(await SHA256.HashDataAsync(file, ct));
+                if (picture)
+                {
+                    // The page made from a picture depends on the measure given with it: another one is another document.
+                    sha = Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(string.Create(CultureInfo.InvariantCulture, $"{sha} {areaSquareMeters} {widthMeters}"))));
+                }
             }
 
             await writeLock.WaitAsync(ct);
@@ -70,8 +81,12 @@ public sealed partial class DocumentStore(StorageOptions options, TimeProvider c
                 IReadOnlyList<VectorPage> pages;
                 try
                 {
-                    await using var pdf = File.OpenRead(temp);
-                    pages = PdfPigVectorExtractor.Extract(pdf);
+                    await using var source = File.OpenRead(temp);
+                    pages = picture ? [PicturePage.Read(source, areaSquareMeters, widthMeters)] : PdfPigVectorExtractor.Extract(source);
+                }
+                catch (PictureRejectedException e)
+                {
+                    throw new DocumentRejectedException(e.Message);
                 }
                 catch (Exception e) when (e is not OperationCanceledException)
                 {
@@ -84,7 +99,7 @@ public sealed partial class DocumentStore(StorageOptions options, TimeProvider c
                     throw new DocumentRejectedException($"The PDF has {pages.Count} pages; at most {options.MaxPages} are accepted.");
                 }
 
-                var info = new DocumentInfo(Guid.NewGuid(), SafeName(fileName), sha, bytes, pages.Count, clock.GetUtcNow());
+                var info = new DocumentInfo(Guid.NewGuid(), SafeName(fileName), sha, bytes, pages.Count, clock.GetUtcNow(), picture ? PicturePage.Ratio : null);
                 var folder = FolderOf(info.Id);
                 Directory.CreateDirectory(System.IO.Path.Combine(folder, "pages"));
                 foreach (var page in pages)
@@ -93,7 +108,7 @@ public sealed partial class DocumentStore(StorageOptions options, TimeProvider c
                     await VectorPageJson.WriteAsync(page, output, ct);
                 }
 
-                File.Move(temp, System.IO.Path.Combine(folder, "source.pdf"));
+                File.Move(temp, System.IO.Path.Combine(folder, picture ? "source.picture" : "source.pdf"));
 
                 // Written last: a document without document.json was not stored completely and is never served.
                 await File.WriteAllTextAsync(System.IO.Path.Combine(folder, "document.json"), JsonSerializer.Serialize(info, Json), ct);

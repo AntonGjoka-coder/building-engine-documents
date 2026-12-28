@@ -1,5 +1,6 @@
 using BuildingEngine.Documents.Storage;
 using Microsoft.AspNetCore.Http.Features;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -25,13 +26,14 @@ app.MapGet("/health", () => Results.Ok(new { status = "ok", service = "documents
 
 var documents = app.MapGroup("/api/v1/documents");
 
-documents.MapPost("/", async (IFormFile file, DocumentStore store, CancellationToken ct) =>
+// A PDF, or a picture of a plan with the measure that gives its scale: the total area, or the overall width.
+documents.MapPost("/", async (IFormFile file, [FromForm] double? areaM2, [FromForm] double? widthM, DocumentStore store, CancellationToken ct) =>
 {
     try
     {
         await using var content = file.OpenReadStream();
-        var stored = await store.SaveAsync(content, file.FileName, ct);
-        var body = new { stored.Document.Id, stored.Document.FileName, stored.Document.Sha256, stored.Document.Bytes, stored.Document.PageCount, stored.Duplicate };
+        var stored = await store.SaveAsync(content, file.FileName, ct, areaM2, widthM);
+        var body = new { stored.Document.Id, stored.Document.FileName, stored.Document.Sha256, stored.Document.Bytes, stored.Document.PageCount, stored.Duplicate, stored.Document.ScaleRatio };
         return stored.Duplicate ? Results.Ok(body) : Results.Created($"/api/v1/documents/{stored.Document.Id}", body);
     }
     catch (DocumentRejectedException e)
